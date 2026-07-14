@@ -1,0 +1,8 @@
+{
+  "title": "Minimalist Task Design",
+  "description": "A product catalog demo built with React and Tailwind CSS.",
+  "language": "en",
+  "icons": {
+    "icon": "/favicon.ico"
+  }
+}
